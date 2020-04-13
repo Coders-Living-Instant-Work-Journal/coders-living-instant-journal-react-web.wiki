@@ -1,4 +1,3 @@
-# API interaction: 
 
 ## User routes
 
