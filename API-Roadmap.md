@@ -90,7 +90,7 @@
   one or more of the following: 
   id? :
   text? :
-  category? 👍 
+  category? : 
   ```
 
 - `DELETE /delete` -->  returns a message : string
