@@ -1,0 +1,1 @@
+![d](file:///Users/peter/Desktop/CLIJDiagrams.jpeg)
