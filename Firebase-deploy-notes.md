@@ -1,9 +1,9 @@
 ## Setup for Google Firebase Hosting (using youtube video)
 1. Create Account on Google Firebase:
-  - [https://firebase.google.com/](https://firebase.google.com/)
+    - [https://firebase.google.com/](https://firebase.google.com/)
 2. Create a Project in your Google Firebase console
 3. Install firebase tools on your system
-  - Run in terminal:  `npm install -g firebase-tools`
+    - Run in terminal:  `npm install -g firebase-tools`
 4. In react project run `npm run build` to build your react project in a build folder
 5. To deploy via the terminal
   1. Login to firebase with: firebase login 
