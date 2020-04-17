@@ -6,7 +6,7 @@
     - Run in terminal:  `npm install -g firebase-tools`
 4. In react project run `npm run build` to build your react project in a build folder
 5. To deploy via the terminal
-  1. Login to firebase with: firebase login 
+  1. Login to firebase with: `firebase login` 
   2. In the terminal go to your react project and run firebase init and follow the init prompts provided
       1. Select the features you want to setup for project, in this case select: Hosting
       2. Select the project you created in your Firebase console
@@ -14,8 +14,8 @@
       4. Answer Yes to SPA
       5. Answer No to Overwrite Index html
       6. Enter your firebase project ID from Firebase console settings
-  3. If it does ask for project ID at the end of init you can set it with firebase use <project id> 
-  4. To finish run the command firebase deploy 
+  3. If it does ask for project ID at the end of init you can set it with `firebase use <project id>`
+  4. To finish run the command `firebase deploy` 
 6. Go to your website, this can be seen after deploy command finishes or in the Firebase projects Hosting page
 
 Re-deploy
