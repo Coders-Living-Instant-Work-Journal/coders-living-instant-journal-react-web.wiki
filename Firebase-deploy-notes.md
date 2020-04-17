@@ -7,7 +7,7 @@
 4. In react project run `npm run build` to build your react project in a build folder
 5. To deploy via the terminal
   1. Login to firebase with: `firebase login` 
-  2. In the terminal go to your react project and run firebase init and follow the init prompts provided
+  2. In the terminal go to your react project and run `firebase init` and follow the init prompts provided
       1. Select the features you want to setup for project, in this case select: Hosting
       2. Select the project you created in your Firebase console
       3. Select the directory you want firebase to host, type build 
